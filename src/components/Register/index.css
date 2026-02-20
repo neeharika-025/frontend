@@ -1,0 +1,11 @@
+.form-component {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;          /* small space between inputs */
+  width: 300px;       /* optional width */
+}
+
+.form-component input {
+  padding: 8px;
+  font-size: 14px;
+}
